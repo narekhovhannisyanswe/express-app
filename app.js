@@ -1,7 +1,8 @@
-import http from "node:http";
+import http from "http";
+import express from "express";
 
-import routes from "./routes.js";
+const app = express();
 
-const server = http.createServer(routes);
+const server = http.createServer(app);
 
 server.listen(process.env.PORT || 3000);
